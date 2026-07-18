@@ -1,0 +1,13 @@
+{
+  "name": "@midnight-credentials/contract",
+  "version": "1.0.0",
+  "description": "Compact smart contract for private academic credentials",
+  "scripts": {
+    "compile": "compactc src/credential.compact --output dist/",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "notes": "Install @midnight-ntwrk/compact-runtime from Midnight's private registry when using the full toolchain"
+}

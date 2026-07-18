@@ -1,0 +1,19 @@
+{
+  "name": "midnight-credentials",
+  "version": "1.0.0",
+  "description": "Private Academic Credentials on Midnight — ZK-proof-based diploma verification",
+  "private": true,
+  "workspaces": [
+    "contract",
+    "api",
+    "frontend"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "dev": "concurrently \"npm run dev -w api\" \"npm run dev -w frontend\"",
+    "compile-contract": "npm run compile -w contract"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
